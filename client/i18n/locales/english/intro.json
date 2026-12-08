@@ -6525,7 +6525,7 @@
       "workshop-report-card-printer": {
         "title": "Build a Report Card Printer",
         "intro": [
-          "In this workshop, you will practice working with primitive data types in Python by creating and printing data for a simple report card."
+          "In this workshop, you will practice working with built-in data types in Python by creating and printing data for a simple report card."
         ]
       },
       "lecture-introduction-to-python-strings": {
@@ -10553,7 +10553,7 @@
       "workshop-report-card-printer": {
         "title": "Build a Report Card Printer",
         "intro": [
-          "In this workshop, you will practice working with primitive data types in Python by creating and printing data for a simple report card."
+          "In this workshop, you will practice working with built-in data types in Python by creating and printing data for a simple report card."
         ]
       },
       "lecture-introduction-to-python-strings-v2": {
@@ -10729,6 +10729,12 @@
         "intro": [
           "Before you're quizzed on dictionaries and sets, you should review what you've learned about them.",
           "Open up this page to review concepts around dictionaries, sets, and how to import modules."
+        ]
+      },
+      "quiz-dictionaries-and-sets-v2": {
+        "title": "Dictionaries and Sets Quiz",
+        "intro": [
+          "Test what you've learned about dictionaries and sets in Python with this quiz."
         ]
       },
       "lecture-working-with-modules-v2": {
@@ -11134,6 +11140,12 @@
           "In this workshop, you'll use recursion and backtracking to build a program that solves Sudoku puzzles."
         ]
       },
+      "lab-non-repeating-permutations-counter": {
+        "title": "Build a Non-Repeating Permutations Counter",
+        "intro": [
+          "In this lab, you will count string permutations that have no identical adjacent characters."
+        ]
+      },
       "lab-n-queens-problem": {
         "title": "Implement the N-Queens Algorithm",
         "intro": [
@@ -11211,6 +11223,12 @@
         "title": "Build a Binary Search Tree",
         "intro": [
           "In this workshop, you'll build a binary search tree, learn how to insert, search for, and delete values, and traverse it with inorder traversal."
+        ]
+      },
+      "lab-tree-traversal": {
+        "title": "Implement Tree Traversal Algorithms",
+        "intro": [
+          "In this lab, you will add preorder, postorder, and level-order traversal methods to a binary search tree."
         ]
       },
       "lecture-understanding-priority-queues-and-heaps": {
